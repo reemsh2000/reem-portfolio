@@ -15,8 +15,8 @@ export const data = [
 		brief: "Joined as a Frontend Developer (Part-time), improving UI components and collaborating with backend teams for seamless integration.",
 	},
 	{
-		time: "Apr 2022 – Jun 2022",
-		company: "Google for Startups (via Gaza Sky Geeks)",
-		brief: "Full Stack Developer trainee, built real-world applications under mentorship, focusing on both frontend and backend skills.",
+		time: "Apr 2022 – Jul 2022",
+		company: "Google for Startups EU",
+		brief: "Worked full-time as a Full Stack Developer (remote), building startup MVPs with Angular and Firebase and improving UI/UX in an agile startup environment.",
 	},
 ];
