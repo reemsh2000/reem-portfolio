@@ -12,7 +12,7 @@ export const data = [
 	{
 		time: "May 2023 – Oct 2023",
 		company: "Fluxir",
-		brief: "Joined as a Frontend Developer (Part-time), improving UI components and collaborating with backend teams for seamless integration.",
+		brief: "Joined as a Frontend Developer (Contract), improving UI components and collaborating with backend teams for seamless integration.",
 	},
 	{
 		time: "Apr 2022 – Jul 2022",
